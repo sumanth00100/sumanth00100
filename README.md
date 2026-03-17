@@ -1,7 +1,7 @@
 # Hi, I'm Sumanth 👋
 
 Full-stack engineer · Vue / React / TypeScript / .NET · Open to new roles  
-📍 Charlotte, NC · https://www.linkedin.com/in/gurramsumanthreddy/ · https://sumanth11-portfolio.netlify.app/ · sgurram1107@gmail.com
+· https://www.linkedin.com/in/gurramsumanthreddy/ · https://sumanth11-portfolio.netlify.app/ · sgurram1107@gmail.com
 
 ---
 
